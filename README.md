@@ -45,13 +45,23 @@ antena 20 MHz -> SpyVerter (+120 MHz) -> RTL-SDR v3 -> Raspberry Pi 3B
 | Raspberry Pi 3B | Raspberry Pi OS Bookworm ou mais novo, fonte de 5 V 2,5 A |
 | RTL-SDR v3 | no USB do Pi |
 | Airspy SpyVerter | offset de 120 MHz; precisa de alimentação: USB (R2) ou bias-tee do RTL-SDR (veja abaixo) |
-| Antena | dipolo de 20,1 MHz (desenho virá em `docs/`); para começar serve um fio longo |
+| Antena | dipolo de 20,1 MHz (desenho abaixo) |
 
 O SpyVerter não funciona sem alimentação. O R2 tem entrada micro-USB: ligue numa porta USB do Pi.
 Outra opção é o bias-tee do RTL-SDR v3 (4,5 V pelo próprio coaxial): `rtl_biast -b 1` (driver do RTL-SDR Blog).
 Com um Nooelec Ham It Up, troque `upconverter_hz` para 125000000 no `config.toml`.
 
 Dica: mantenha o Pi longe da antena; fontes chaveadas geram ruído em HF.
+
+## Antena: dipolo de 20,1 MHz
+
+![Dipolo de 20,1 MHz](docs/dipole-20m.png)
+
+Dois braços de 3,55 m (corte em 3,70 m), fio no sentido leste-oeste a ~3,7 m do chão, choke 1:1 no centro
+e coaxial RG-6 de 75 ohms até o SpyVerter. Longe da casa, de fios de energia e do Pi.
+Um fio curto (1 m) capta quase nada em 20 MHz: o espectro fica só com o ruído do receptor.
+
+O desenho é gerado por `python3 tools/dipole.py docs/dipole-20m.svg`.
 
 ## Instalação no Pi
 
