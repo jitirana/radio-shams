@@ -1,0 +1,66 @@
+"""Turn an rtl_power CSV block into a spectrogram PNG.
+
+    python3 -m radioshams.spectrogram block.csv [out.png]
+"""
+
+import sys
+from pathlib import Path
+
+import numpy as np
+
+from . import config, rtlcsv
+
+
+def flatten(power_db):
+    """Remove the receiver's frequency response: subtract each bin's median over time.
+
+    What is left is the change against the background, so bursts stand out while
+    steady carriers (broadcast stations) turn into flat lines near 0 dB.
+    """
+    return power_db - np.nanmedian(power_db, axis=0, keepdims=True)
+
+
+def render(csv_path, png_path, upconverter_hz, title=""):
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.dates as mdates
+    import matplotlib.pyplot as plt
+
+    times, freqs, power = rtlcsv.read(csv_path, upconverter_hz)
+    if len(times) < 2:
+        return False
+    rel = flatten(power)
+    lo, hi = np.nanpercentile(rel, [2, 99.5])
+
+    fig, ax = plt.subplots(figsize=(12, 6), dpi=100)
+    t0, t1 = mdates.date2num(times[0]), mdates.date2num(times[-1])
+    im = ax.imshow(rel.T, origin="lower", aspect="auto", cmap="inferno",
+                   vmin=lo, vmax=hi, interpolation="nearest",
+                   extent=[t0, t1, freqs[0] / 1e6, freqs[-1] / 1e6])
+    ax.xaxis_date()
+    ax.xaxis.set_major_formatter(mdates.DateFormatter("%H:%M"))
+    ax.set_xlabel("UTC")
+    ax.set_ylabel("MHz")
+    ax.set_title(title or f"{times[0]:%Y-%m-%d %H:%M} - {times[-1]:%H:%M} UTC")
+    fig.colorbar(im, ax=ax, label="dB above median")
+    fig.tight_layout()
+    fig.savefig(png_path)
+    plt.close(fig)
+    return True
+
+
+def main(argv=None):
+    argv = sys.argv[1:] if argv is None else argv
+    if not argv:
+        print(__doc__)
+        return 2
+    cfg = config.load()
+    csv_path = Path(argv[0])
+    png_path = Path(argv[1]) if len(argv) > 1 else csv_path.with_suffix(".png")
+    ok = render(csv_path, png_path, cfg["receiver"]["upconverter_hz"])
+    print(png_path if ok else "not enough data")
+    return 0 if ok else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

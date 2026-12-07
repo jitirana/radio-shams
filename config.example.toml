@@ -1,0 +1,34 @@
+# radio-shams configuration. Copy to config.toml and edit.
+# No secrets live here: everything is stored and viewed locally on the Pi.
+
+[station]
+name = "Cedro-CE"
+latitude = -6.60          # degrees, south is negative
+longitude = -39.06        # degrees, west is negative
+elevation_m = 260
+timezone = "America/Fortaleza"
+
+[receiver]
+# Nooelec Ham It Up: the RTL-SDR is tuned to the HF frequency + this offset.
+upconverter_hz = 125000000
+freq_start_hz = 17000000  # 17-25 MHz covers Jupiter (and the Sun) around 20.1 MHz
+freq_stop_hz = 25000000
+bin_hz = 2000             # rtl_power bin size
+integration_s = 1         # rtl_power integrates in whole seconds
+gain_db = 30              # 0 = automatic gain; lower it if strong stations saturate
+ppm = 0                   # RTL-SDR v3 has a TCXO; 0 is usually fine
+crop = 0.3                # discard 30% of each hop (the edges of the RTL filter)
+
+[observing]
+# "jupiter": only while Jupiter is up and the Sun is down
+# "sun":     only while the Sun is up
+# "always":  scan all the time
+mode = "jupiter"
+block_minutes = 30        # one CSV file and one spectrogram per block
+data_dir = "~/radio-shams-data"
+keep_csv = false          # raw CSV is ~50 MB per block; keep only the PNG by default
+
+[prediction]
+days = 5
+step_minutes = 15
+io_only = false

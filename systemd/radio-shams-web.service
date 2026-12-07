@@ -1,0 +1,11 @@
+[Unit]
+Description=radio-shams: local web page with the spectrograms (port 8080)
+After=network-online.target
+
+[Service]
+User=@USER@
+ExecStart=/usr/bin/python3 -m http.server 8080 --directory @DATA@
+Restart=always
+
+[Install]
+WantedBy=multi-user.target

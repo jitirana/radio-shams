@@ -1,0 +1,14 @@
+[Unit]
+Description=radio-shams: Jupiter/Sun decametric observing (RTL-SDR + upconverter)
+After=network-online.target time-sync.target
+Wants=network-online.target
+
+[Service]
+User=@USER@
+WorkingDirectory=@DIR@
+ExecStart=/usr/bin/python3 -m radioshams.observe
+Restart=always
+RestartSec=30
+
+[Install]
+WantedBy=multi-user.target
