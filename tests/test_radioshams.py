@@ -16,8 +16,8 @@ def write_csv(path, sweeps=3):
     lines = []
     for s in range(sweeps):
         t = f"2026-12-07, 03:00:0{s}"
-        lines.append(f"{t}, 142000000, 142010000, 2000.00, 100, " + ", ".join(["-50"] * 5))
-        lines.append(f"{t}, 142010000, 142020000, 2000.00, 100, " + ", ".join(["-40"] * 5))
+        lines.append(f"{t}, 137000000, 137010000, 2000.00, 100, " + ", ".join(["-50"] * 5))
+        lines.append(f"{t}, 137010000, 137020000, 2000.00, 100, " + ", ".join(["-40"] * 5))
     lines.append("2026-12-07, 03:00:09, 1420")             # truncated last line
     path.write_text("\n".join(lines) + "\n")
 
@@ -25,7 +25,7 @@ def write_csv(path, sweeps=3):
 def test_rtl_power_command_adds_upconverter_offset():
     cmd = scan.rtl_power_cmd(RX, 30, "x.csv")
     assert cmd[0] == "rtl_power"
-    assert cmd[cmd.index("-f") + 1] == "142000000:150000000:2000"
+    assert cmd[cmd.index("-f") + 1] == "137000000:145000000:2000"
     assert cmd[cmd.index("-e") + 1] == "30m"
     assert cmd[-1] == "x.csv"
 
