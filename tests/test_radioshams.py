@@ -1,6 +1,6 @@
 """Host tests: run with  python3 -m pytest -q  (no radio needed)."""
 
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 import numpy as np
 import pytest
@@ -84,14 +84,14 @@ def test_sources():
     assert predict.source(50, 0) == ""
 
 
-def test_prediction_only_when_jupiter_up_and_sun_down():
+def test_prediction_only_when_jupiter_high_enough_and_sun_down():
     start = datetime(2026, 12, 7, tzinfo=timezone.utc)
     preds = predict.predict(CFG["station"], start, 2)
     assert preds
     obs = predict.observer(CFG["station"])
     for p in preds:
-        jup, sun = predict.sky(obs, p.time)
-        assert jup and not sun
+        alt, sun = predict.sky_alt(obs, p.time)
+        assert alt >= 10 and not sun
 
 
 def test_observing_modes():
@@ -99,3 +99,31 @@ def test_observing_modes():
     assert not observe.allowed("jupiter", True, True)
     assert observe.allowed("sun", False, True)
     assert observe.allowed("always", False, False)
+
+
+def test_windows_merge_consecutive_steps():
+    t = datetime(2026, 12, 11, 4, 45, tzinfo=timezone.utc)
+    m = lambda k, src, alt: predict.Prediction(t + timedelta(minutes=15 * k), 0, 0, src, alt)
+    wins = predict.windows([m(0, "Io-A", 50), m(1, "Io-A", 60), m(2, "Io-C", 65), m(5, "Io-C", 40)])
+    assert [(w.source, w.max_alt) for w in wins] == [("Io-A", 60), ("Io-C", 65), ("Io-C", 40)]
+    assert wins[0].end == t + timedelta(minutes=30)
+
+
+def test_forecast_starts_now_and_marks_io():
+    now = datetime(2026, 12, 11, 12, 7, tzinfo=timezone.utc)
+    text = predict.forecast(CFG, now, days=2)
+    assert "sex 11/12" in text and "qui 10/12" not in text
+    assert "* 01:45-04:15  Io-A" in text          # night of 11 to 12 December, local time
+    assert "Sol 05:14-17:44" in text
+
+
+def test_forecast_after_midnight_shows_the_current_night():
+    now = datetime(2026, 12, 12, 5, 0, tzinfo=timezone.utc)   # 02:00 local on the 12th
+    text = predict.forecast(CFG, now, days=1)
+    assert "noite de 11/12 para 12/12" in text
+    assert "01:45" not in text                     # already past
+
+
+def test_low_jupiter_is_left_out():
+    text = predict.forecast(CFG, datetime(2026, 12, 13, 12, 0, tzinfo=timezone.utc), days=1)
+    assert "22:15-22:30  Io-C" not in text          # Jupiter only 1 degree up

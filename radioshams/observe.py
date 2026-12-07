@@ -10,7 +10,6 @@ web page and the daily prediction up to date.
 import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from zoneinfo import ZoneInfo
 
 from . import config, predict, scan, spectrogram, web
 
@@ -23,12 +22,8 @@ def allowed(mode, jupiter_up, sun_up):
     return jupiter_up and not sun_up        # "jupiter"
 
 
-def refresh_prediction(cfg, data_dir, day):
-    pc = cfg["prediction"]
-    start = datetime(day.year, day.month, day.day, tzinfo=timezone.utc)
-    preds = predict.predict(cfg["station"], start, pc["days"], pc["step_minutes"], pc["io_only"])
-    text = predict.format_table(preds, ZoneInfo(cfg["station"]["timezone"]))
-    (data_dir / "prediction.txt").write_text(text + "\n", encoding="utf-8")
+def refresh_prediction(cfg, data_dir):
+    (data_dir / "prediction.txt").write_text(predict.forecast(cfg), encoding="utf-8")
 
 
 def main():
@@ -38,14 +33,14 @@ def main():
     data_dir = Path(obs_cfg["data_dir"])
     data_dir.mkdir(parents=True, exist_ok=True)
     observer = predict.observer(cfg["station"])
-    last_day = None
+    last_refresh = None
 
     while True:
         now = datetime.now(timezone.utc)
-        if now.date() != last_day:
-            refresh_prediction(cfg, data_dir, now.date())
+        if last_refresh is None or now - last_refresh > timedelta(minutes=30):
+            refresh_prediction(cfg, data_dir)       # always starts "now"
             web.write_index(data_dir)
-            last_day = now.date()
+            last_refresh = now
 
         jup_up, sun_up = predict.sky(observer, now)
         if not allowed(obs_cfg["mode"], jup_up, sun_up):

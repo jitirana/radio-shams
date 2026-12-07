@@ -35,7 +35,8 @@ antena 20 MHz -> SpyVerter (+120 MHz) -> RTL-SDR v3 -> Raspberry Pi 3B
 - **Espectrograma**: tempo × frequência, com a resposta do receptor removida (cada frequência menos a sua
   mediana), de modo que as explosões aparecem como manchas claras e as emissoras viram linhas finas.
 - **Previsão**: CML III (longitude central de Júpiter) e fase de Io a cada 15 min, só quando Júpiter está
-  acima do horizonte e o Sol abaixo; fontes A, B, C, Io-A, Io-B e Io-C.
+  acima do horizonte e o Sol abaixo em Cedro; agrupada em janelas por noite, em horário local,
+  com a altura máxima de Júpiter e o horário do Sol de cada dia. Fontes A, B, C, Io-A, Io-B e Io-C.
 - **Página local**: os espectrogramas mais recentes e a previsão, atualizada a cada bloco.
 
 ## Hardware
@@ -88,16 +89,23 @@ git pull && sudo systemctl restart radio-shams
 
 ## Comandos úteis
 
-Previsão para os próximos dias:
+Previsão para as próximas 7 noites, em horário local, a partir de agora (só o que dá para captar daqui:
+Júpiter a 10° ou mais e o Sol abaixo; `*` marca as fontes ligadas a Io, as de maior chance):
 
 ```bash
-python3 -m radioshams.predict -d 5
+python3 -m radioshams.predict -d 7
 ```
 
-Só as fontes ligadas a Io:
+Só as fontes ligadas a Io, num mês:
 
 ```bash
-python3 -m radioshams.predict -i
+python3 -m radioshams.predict -d 30 -i
+```
+
+Tabela passo a passo com CML III e fase de Io:
+
+```bash
+python3 -m radioshams.predict -t
 ```
 
 Gerar o espectrograma de um CSV guardado (`keep_csv = true`):
@@ -119,6 +127,8 @@ journalctl -u radio-shams -f
 | `observing.mode` | `jupiter` | `jupiter` (Júpiter acima e Sol abaixo do horizonte), `sun` (de dia) ou `always` |
 | `receiver.gain_db` | 30 | abaixe se as emissoras de 21,45-21,85 MHz saturarem |
 | `receiver.upconverter_hz` | 120000000 | offset do upconverter (SpyVerter 120 MHz, Ham It Up 125 MHz) |
+| `prediction.min_altitude_deg` | 10 | Júpiter mais baixo que isso não entra na previsão |
+| `prediction.days` | 7 | noites mostradas na página |
 | `observing.keep_csv` | false | o CSV tem ~50 MB por bloco; por padrão fica só o PNG |
 
 ## O que esperar
