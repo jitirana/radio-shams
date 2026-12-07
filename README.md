@@ -1,6 +1,6 @@
 # radio-shams
 
-Radioastronomia em casa: um Raspberry Pi 3B com um RTL-SDR v3 e um upconverter Nooelec
+Radioastronomia em casa: um Raspberry Pi 3B com um RTL-SDR v3 e um upconverter SpyVerter
 escutando as tempestades de rádio de **Júpiter** (ligadas à lua Io) e as explosões de rádio
 do **Sol**, na faixa de 17 a 25 MHz.
 
@@ -23,15 +23,15 @@ que observa sozinho quando Júpiter está acima do horizonte e o Sol abaixo.
 ## Como funciona
 
 ```
-antena 20 MHz -> Ham It Up (+125 MHz) -> RTL-SDR v3 -> Raspberry Pi 3B
-                                                       |- rtl_power: 142-150 MHz = 17-25 MHz
+antena 20 MHz -> SpyVerter (+120 MHz) -> RTL-SDR v3 -> Raspberry Pi 3B
+                                                       |- rtl_power: 137-145 MHz = 17-25 MHz
                                                        |- espectrograma PNG a cada 30 min
                                                        |- previsão Júpiter-Io (5 dias)
                                                        '- página web em http://<ip-do-pi>:8080
 ```
 
 - **Observação**: blocos de 30 minutos com `rtl_power` (bins de 2 kHz, integração de 1 s).
-  O offset de 125 MHz do upconverter é somado na sintonia e subtraído no gráfico.
+  O offset de 120 MHz do upconverter é somado na sintonia e subtraído no gráfico.
 - **Espectrograma**: tempo × frequência, com a resposta do receptor removida (cada frequência menos a sua
   mediana), de modo que as explosões aparecem como manchas claras e as emissoras viram linhas finas.
 - **Previsão**: CML III (longitude central de Júpiter) e fase de Io a cada 15 min, só quando Júpiter está
@@ -44,10 +44,24 @@ antena 20 MHz -> Ham It Up (+125 MHz) -> RTL-SDR v3 -> Raspberry Pi 3B
 |---|---|
 | Raspberry Pi 3B | Raspberry Pi OS Bookworm ou mais novo, fonte de 5 V 2,5 A |
 | RTL-SDR v3 | no USB do Pi |
-| Nooelec Ham It Up | chave em **upconvert** (não em bypass); offset de 125 MHz |
-| Antena | dipolo de 20,1 MHz (desenho virá em `docs/`); para começar serve um fio longo |
+| Airspy SpyVerter | offset de 120 MHz; precisa de alimentação: USB (R2) ou bias-tee do RTL-SDR (veja abaixo) |
+| Antena | dipolo de 20,1 MHz (desenho abaixo) |
 
-Dica: alimente o Ham It Up pelo USB e mantenha o Pi longe da antena; fontes chaveadas geram ruído em HF.
+O SpyVerter não funciona sem alimentação. O R2 tem entrada micro-USB: ligue numa porta USB do Pi.
+Outra opção é o bias-tee do RTL-SDR v3 (4,5 V pelo próprio coaxial): `rtl_biast -b 1` (driver do RTL-SDR Blog).
+Com um Nooelec Ham It Up, troque `upconverter_hz` para 125000000 no `config.toml`.
+
+Dica: mantenha o Pi longe da antena; fontes chaveadas geram ruído em HF.
+
+## Antena: dipolo de 20,1 MHz
+
+![Dipolo de 20,1 MHz](docs/dipole-20m.png)
+
+Dois braços de 3,55 m (corte em 3,70 m), fio no sentido leste-oeste a ~3,7 m do chão, choke 1:1 no centro
+e coaxial RG-6 de 75 ohms até o SpyVerter. Longe da casa, de fios de energia e do Pi.
+Um fio curto (1 m) capta quase nada em 20 MHz: o espectro fica só com o ruído do receptor.
+
+O desenho é gerado por `python3 tools/dipole.py docs/dipole-20m.svg`.
 
 ## Instalação no Pi
 
@@ -104,7 +118,7 @@ journalctl -u radio-shams -f
 |---|---|---|
 | `observing.mode` | `jupiter` | `jupiter` (Júpiter acima e Sol abaixo do horizonte), `sun` (de dia) ou `always` |
 | `receiver.gain_db` | 30 | abaixe se as emissoras de 21,45-21,85 MHz saturarem |
-| `receiver.upconverter_hz` | 125000000 | offset do Ham It Up |
+| `receiver.upconverter_hz` | 120000000 | offset do upconverter (SpyVerter 120 MHz, Ham It Up 125 MHz) |
 | `observing.keep_csv` | false | o CSV tem ~50 MB por bloco; por padrão fica só o PNG |
 
 ## O que esperar

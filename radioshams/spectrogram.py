@@ -32,17 +32,26 @@ def render(csv_path, png_path, upconverter_hz, title=""):
     rel = flatten(power)
     lo, hi = np.nanpercentile(rel, [2, 99.5])
 
-    fig, ax = plt.subplots(figsize=(12, 6), dpi=100)
+    fig, (ax, sx) = plt.subplots(1, 2, figsize=(13, 6), dpi=100, sharey=True,
+                                 gridspec_kw={"width_ratios": [5, 1]})
     t0, t1 = mdates.date2num(times[0]), mdates.date2num(times[-1])
     im = ax.imshow(rel.T, origin="lower", aspect="auto", cmap="inferno",
                    vmin=lo, vmax=hi, interpolation="nearest",
                    extent=[t0, t1, freqs[0] / 1e6, freqs[-1] / 1e6])
     ax.xaxis_date()
-    ax.xaxis.set_major_formatter(mdates.DateFormatter("%H:%M"))
+    short = (times[-1] - times[0]).total_seconds() < 600
+    ax.xaxis.set_major_formatter(mdates.DateFormatter("%H:%M:%S" if short else "%H:%M"))
     ax.set_xlabel("UTC")
     ax.set_ylabel("MHz")
-    ax.set_title(title or f"{times[0]:%Y-%m-%d %H:%M} - {times[-1]:%H:%M} UTC")
-    fig.colorbar(im, ax=ax, label="dB above median")
+    hm = "%H:%M:%S" if short else "%H:%M"
+    ax.set_title(title or f"{times[0]:%Y-%m-%d} {times[0].strftime(hm)} - {times[-1].strftime(hm)} UTC")
+    fig.colorbar(im, ax=ax, label="dB above median", pad=0.01)
+
+    # median spectrum: steady signals (stations, spurs) that the flattened
+    # spectrogram hides on purpose
+    sx.plot(np.nanmedian(power, axis=0), freqs / 1e6, lw=0.6, color="tab:blue")
+    sx.set_xlabel("median dB")
+    sx.grid(alpha=0.3)
     fig.tight_layout()
     fig.savefig(png_path)
     plt.close(fig)

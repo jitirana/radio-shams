@@ -1,6 +1,6 @@
 # radio-shams
 
-Raspberry Pi 3B + RTL-SDR v3 + Nooelec Ham It Up (125 MHz) observing Jupiter and the Sun at 17-25 MHz.
+Raspberry Pi 3B + RTL-SDR v3 + Airspy SpyVerter (120 MHz LO) observing Jupiter and the Sun at 17-25 MHz.
 Based on radio-astronomy-fftw by Mario Cannistrà (MIT): keep his copyright notice in LICENSE and in
 `radioshams/predict.py`, and the credit in the README.
 

@@ -9,8 +9,9 @@ elevation_m = 260
 timezone = "America/Fortaleza"
 
 [receiver]
-# Nooelec Ham It Up: the RTL-SDR is tuned to the HF frequency + this offset.
-upconverter_hz = 125000000
+# Upconverter LO: SpyVerter 120 MHz (Nooelec Ham It Up: 125 MHz).
+# The RTL-SDR is tuned to the HF frequency + this offset.
+upconverter_hz = 120000000
 freq_start_hz = 17000000  # 17-25 MHz covers Jupiter (and the Sun) around 20.1 MHz
 freq_stop_hz = 25000000
 bin_hz = 2000             # rtl_power bin size

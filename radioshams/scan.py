@@ -8,7 +8,7 @@ def rtl_power_cmd(rx, minutes, out_csv):
     """Build the rtl_power command for one block.
 
     The RTL-SDR is tuned to the HF band + the upconverter offset
-    (17-25 MHz becomes 142-150 MHz with a 125 MHz Ham It Up).
+    (17-25 MHz becomes 137-145 MHz with the 120 MHz SpyVerter).
     """
     off = rx["upconverter_hz"]
     start = rx["freq_start_hz"] + off

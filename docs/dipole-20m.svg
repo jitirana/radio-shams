@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1090" width="1400" height="1090" font-family="Arial, Helvetica, sans-serif" font-size="14">
+<title>Dipolo de 20,1 MHz</title>
+<rect width="1400" height="1090" fill="#ffffff"/>
+<text x="700.0" y="40" font-size="21" text-anchor="middle" fill="#1d2430" font-weight="bold" stroke="#ffffff" stroke-width="5" paint-order="stroke">Dipolo de 1/2 onda para 20,1 MHz (Júpiter e Sol) - vista lateral</text>
+<text x="700.0" y="64" font-size="13" text-anchor="middle" fill="#55606e" stroke="#ffffff" stroke-width="5" paint-order="stroke">Só recepção. Fio horizontal no sentido leste-oeste, a 1/4 de onda do chão: máximo de recepção para cima, onde Júpiter passa em Cedro.</text>
+<rect x="40" y="631.7910447761194" width="1320" height="14" fill="#cdb894"/>
+<text x="60" y="665.7910447761194" font-size="12" text-anchor="start" fill="#7a6a4a">chão</text>
+<rect x="187.2985074626866" y="215.00000000000006" width="14" height="416.79104477611935" fill="#b98f5a" stroke="#7a5a32"/>
+<path d="M194.2985074626866 220.00000000000006 L284.2985074626866 631.7910447761194" stroke="#9aa3ab" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="1078.7014925373135" y="215.00000000000006" width="14" height="416.79104477611935" fill="#b98f5a" stroke="#7a5a32"/>
+<path d="M1085.7014925373135 220.00000000000006 L995.7014925373135 631.7910447761194" stroke="#9aa3ab" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="180.2985074626866" y="501.7910447761194" font-size="12" text-anchor="end" fill="#1d2430" stroke="#ffffff" stroke-width="5" paint-order="stroke">mastro de</text>
+<text x="180.2985074626866" y="517.7910447761194" font-size="12" text-anchor="end" fill="#1d2430" stroke="#ffffff" stroke-width="5" paint-order="stroke">madeira, PVC</text>
+<text x="180.2985074626866" y="533.7910447761194" font-size="12" text-anchor="end" fill="#1d2430" stroke="#ffffff" stroke-width="5" paint-order="stroke">ou bambu</text>
+<text x="264.2985074626866" y="611.7910447761194" font-size="11" text-anchor="start" fill="#7d868e" stroke="#ffffff" stroke-width="5" paint-order="stroke">estai</text>
+<path d="M194.2985074626866 240.00000000000006 H257.7985074626866" stroke="#d08a2a" stroke-width="2" stroke-dasharray="3 3"/>
+<path d="M1022.2014925373135 240.00000000000006 H1085.7014925373135" stroke="#d08a2a" stroke-width="2" stroke-dasharray="3 3"/>
+<rect x="248.7985074626866" y="232.00000000000006" width="18" height="16" rx="4" fill="#ffffff" stroke="#55606e" stroke-width="2"/>
+<rect x="1013.2014925373135" y="232.00000000000006" width="18" height="16" rx="4" fill="#ffffff" stroke="#55606e" stroke-width="2"/>
+<text x="206.2985074626866" y="218.00000000000006" font-size="11" text-anchor="start" fill="#a0641a" stroke="#ffffff" stroke-width="5" paint-order="stroke">corda de nylon</text>
+<text x="257.7985074626866" y="270.00000000000006" font-size="11" text-anchor="middle" fill="#1d2430" stroke="#ffffff" stroke-width="5" paint-order="stroke">isolador</text>
+<text x="1022.2014925373135" y="270.00000000000006" font-size="11" text-anchor="middle" fill="#1d2430" stroke="#ffffff" stroke-width="5" paint-order="stroke">isolador</text>
+<path d="M267.7985074626866 240.00000000000006 H628 M652 240.00000000000006 H1012.2014925373135" stroke="#b06a1a" stroke-width="4"/>
+<rect x="626" y="230.00000000000006" width="28" height="20" rx="3" fill="#eef1f4" stroke="#55606e" stroke-width="2"/>
+<path d="M267.7985074626866 180.00000000000006 H626 M267.7985074626866 173.00000000000006 V187.00000000000006 M626 173.00000000000006 V187.00000000000006" stroke="#1f5fa8" stroke-width="1.5"/>
+<text x="446.89925373134326" y="172.00000000000006" font-size="15" text-anchor="middle" fill="#1f5fa8" font-weight="bold" stroke="#ffffff" stroke-width="5" paint-order="stroke">3,54 m</text>
+<text x="446.89925373134326" y="200.00000000000006" font-size="12" text-anchor="middle" fill="#1f5fa8" stroke="#ffffff" stroke-width="5" paint-order="stroke">corte em 3,70 m e apare</text>
+<path d="M654 180.00000000000006 H1012.2014925373135 M654 173.00000000000006 V187.00000000000006 M1012.2014925373135 173.00000000000006 V187.00000000000006" stroke="#1f5fa8" stroke-width="1.5"/>
+<text x="833.1007462686567" y="172.00000000000006" font-size="15" text-anchor="middle" fill="#1f5fa8" font-weight="bold" stroke="#ffffff" stroke-width="5" paint-order="stroke">3,54 m</text>
+<text x="833.1007462686567" y="200.00000000000006" font-size="12" text-anchor="middle" fill="#1f5fa8" stroke="#ffffff" stroke-width="5" paint-order="stroke">corte em 3,70 m e apare</text>
+<path d="M267.7985074626866 120.00000000000006 H1012.2014925373135 M267.7985074626866 113.00000000000006 V127.00000000000006 M1012.2014925373135 113.00000000000006 V127.00000000000006" stroke="#1f5fa8" stroke-width="1.5"/>
+<text x="640.0" y="112.00000000000006" font-size="15" text-anchor="middle" fill="#1f5fa8" font-weight="bold" stroke="#ffffff" stroke-width="5" paint-order="stroke">total 7,1 m (1/2 onda)</text>
+<path d="M640 250.00000000000006 V571.7910447761194 Q640 601.7910447761194 670 601.7910447761194 H1340" fill="none" stroke="#222" stroke-width="5"/>
+<rect x="618" y="288.00000000000006" width="44" height="40" rx="6" fill="#4b4f55"/>
+<text x="672" y="306.00000000000006" font-size="12" text-anchor="start" fill="#1d2430" stroke="#ffffff" stroke-width="5" paint-order="stroke">choke 1:1: 8 voltas do coaxial</text>
+<text x="672" y="322.00000000000006" font-size="12" text-anchor="start" fill="#1d2430" stroke="#ffffff" stroke-width="5" paint-order="stroke">num toroide FT-240-43 (ou 5-6 ferrites de clipe)</text>
+<text x="672" y="390.00000000000006" font-size="12" text-anchor="start" fill="#1d2430" stroke="#ffffff" stroke-width="5" paint-order="stroke">coaxial RG-6 (75 ohms) descendo na vertical</text>
+<text x="672" y="406.00000000000006" font-size="12" text-anchor="start" fill="#1d2430" stroke="#ffffff" stroke-width="5" paint-order="stroke">pelo menos 2-3 m antes de dobrar</text>
+<text x="1340" y="667.7910447761194" font-size="13" text-anchor="end" fill="#1d2430" font-weight="bold" stroke="#ffffff" stroke-width="5" paint-order="stroke">→ para a casa: SpyVerter → RTL-SDR → Pi</text>
+<text x="1340" y="685.7910447761194" font-size="12" text-anchor="end" fill="#55606e" stroke="#ffffff" stroke-width="5" paint-order="stroke">longe de fios de energia; antena a 15 m ou mais da casa</text>
+<path d="M1155.7014925373135 240.00000000000006 V631.7910447761194 M1148.7014925373135 240.00000000000006 H1162.7014925373135 M1148.7014925373135 631.7910447761194 H1162.7014925373135" stroke="#1f5fa8" stroke-width="1.5"/>
+<text x="1165.7014925373135" y="427.8955223880597" font-size="15" text-anchor="start" fill="#1f5fa8" font-weight="bold" stroke="#ffffff" stroke-width="5" paint-order="stroke">3,7 m</text>
+<text x="1165.7014925373135" y="445.8955223880597" font-size="12" text-anchor="start" fill="#1f5fa8" stroke="#ffffff" stroke-width="5" paint-order="stroke">(1/4 de onda)</text>
+<text x="1165.7014925373135" y="461.8955223880597" font-size="12" text-anchor="start" fill="#1f5fa8" stroke="#ffffff" stroke-width="5" paint-order="stroke">3 a 4 m serve</text>
+<rect x="40" y="711.7910447761194" width="560" height="360" rx="8" fill="#fafbfc" stroke="#c9ced6" stroke-width="1.5"/>
+<text x="60" y="741.7910447761194" font-size="15" text-anchor="start" fill="#1d2430" font-weight="bold">Detalhe: ligação do cabo no centro</text>
+<rect x="240.0" y="801.7910447761194" width="160" height="60" rx="6" fill="#eef1f4" stroke="#55606e" stroke-width="2"/>
+<text x="320.0" y="823.7910447761194" font-size="12" text-anchor="middle" fill="#1d2430">isolador central</text>
+<text x="320.0" y="839.7910447761194" font-size="11" text-anchor="middle" fill="#55606e">(placa de PVC/acrílico)</text>
+<circle cx="260.0" cy="849.7910447761194" r="5" fill="#ffffff" stroke="#55606e" stroke-width="2"/>
+<path d="M260.0 849.7910447761194 L220.0 811.7910447761194 H60.0" fill="none" stroke="#b06a1a" stroke-width="4"/>
+<circle cx="380.0" cy="849.7910447761194" r="5" fill="#ffffff" stroke="#55606e" stroke-width="2"/>
+<path d="M380.0 849.7910447761194 L420.0 811.7910447761194 H580.0" fill="none" stroke="#b06a1a" stroke-width="4"/>
+<text x="70.0" y="801.7910447761194" font-size="12" text-anchor="start" fill="#1d2430" stroke="#ffffff" stroke-width="5" paint-order="stroke">braço esquerdo</text>
+<text x="570.0" y="801.7910447761194" font-size="12" text-anchor="end" fill="#1d2430" stroke="#ffffff" stroke-width="5" paint-order="stroke">braço direito</text>
+<path d="M320.0 1041.7910447761194 V941.7910447761194" stroke="#222" stroke-width="10"/>
+<path d="M320.0 941.7910447761194 C320.0 911.7910447761194 260.0 891.7910447761194 260.0 849.7910447761194" fill="none" stroke="#c48a2a" stroke-width="3"/>
+<path d="M320.0 941.7910447761194 C320.0 911.7910447761194 380.0 891.7910447761194 380.0 849.7910447761194" fill="none" stroke="#7d868e" stroke-width="4" stroke-dasharray="2 2"/>
+<text x="250.0" y="921.7910447761194" font-size="12" text-anchor="end" fill="#1d2430" stroke="#ffffff" stroke-width="5" paint-order="stroke">vivo (centro)</text>
+<text x="250.0" y="937.7910447761194" font-size="12" text-anchor="end" fill="#1d2430" stroke="#ffffff" stroke-width="5" paint-order="stroke">→ braço esquerdo</text>
+<text x="390.0" y="921.7910447761194" font-size="12" text-anchor="start" fill="#1d2430" stroke="#ffffff" stroke-width="5" paint-order="stroke">malha</text>
+<text x="390.0" y="937.7910447761194" font-size="12" text-anchor="start" fill="#1d2430" stroke="#ffffff" stroke-width="5" paint-order="stroke">→ braço direito</text>
+<text x="334.0" y="1031.7910447761194" font-size="11" text-anchor="start" fill="#1d2430" stroke="#ffffff" stroke-width="5" paint-order="stroke">coaxial preso ao isolador com abraçadeira</text>
+<text x="334.0" y="1047.7910447761194" font-size="11" text-anchor="start" fill="#1d2430" stroke="#ffffff" stroke-width="5" paint-order="stroke">(o peso não pode puxar as soldas)</text>
+<text x="60" y="1005.7910447761194" font-size="11" text-anchor="start" fill="#1d2430" stroke="#ffffff" stroke-width="5" paint-order="stroke">Solde ou use terminal + parafuso inox;</text>
+<text x="60" y="1021.7910447761194" font-size="11" text-anchor="start" fill="#1d2430" stroke="#ffffff" stroke-width="5" paint-order="stroke">cubra tudo com fita autofusão</text>
+<text x="60" y="1037.7910447761194" font-size="11" text-anchor="start" fill="#1d2430" stroke="#ffffff" stroke-width="5" paint-order="stroke">e depois fita isolante.</text>
+<rect x="620" y="711.7910447761194" width="300" height="360" rx="8" fill="#fafbfc" stroke="#c9ced6" stroke-width="1.5"/>
+<text x="640" y="741.7910447761194" font-size="15" text-anchor="start" fill="#1d2430" font-weight="bold">Vista de cima</text>
+<ellipse cx="770.0" cy="883.7910447761194" rx="66" ry="96" fill="#e6f0fa" stroke="#1f5fa8" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M660.0 883.7910447761194 H880.0" stroke="#b06a1a" stroke-width="4"/>
+<rect x="764.0" y="877.7910447761194" width="12" height="12" fill="#eef1f4" stroke="#55606e"/>
+<text x="652.0" y="888.7910447761194" font-size="15" text-anchor="end" fill="#1d2430" font-weight="bold" stroke="#ffffff" stroke-width="5" paint-order="stroke">O</text>
+<text x="888.0" y="888.7910447761194" font-size="15" text-anchor="start" fill="#1d2430" font-weight="bold" stroke="#ffffff" stroke-width="5" paint-order="stroke">L</text>
+<text x="770.0" y="777.7910447761194" font-size="15" text-anchor="middle" fill="#1d2430" font-weight="bold" stroke="#ffffff" stroke-width="5" paint-order="stroke">N</text>
+<text x="770.0" y="1003.7910447761194" font-size="15" text-anchor="middle" fill="#1d2430" font-weight="bold" stroke="#ffffff" stroke-width="5" paint-order="stroke">S</text>
+<text x="770.0" y="1041.7910447761194" font-size="11.5" text-anchor="middle" fill="#1d2430">fio leste-oeste: recebe melhor de cima</text>
+<text x="770.0" y="1058.7910447761194" font-size="11.5" text-anchor="middle" fill="#1f5fa8">e dos lados norte e sul (área azul)</text>
+<rect x="940" y="711.7910447761194" width="420" height="360" rx="8" fill="#fafbfc" stroke="#c9ced6" stroke-width="1.5"/>
+<text x="958" y="739.7910447761194" font-size="12.5" font-weight="bold">Material</text>
+<text x="958" y="763.7910447761194" font-size="12.5">• 8 m de fio de cobre 1,5-2,5 mm² (fio de instalação)</text>
+<text x="958" y="787.7910447761194" font-size="12.5">• 3 isoladores (centro + 2 pontas), PVC ou acrílico</text>
+<text x="958" y="811.7910447761194" font-size="12.5">• corda de nylon, 2 mastros de 4 m, estais</text>
+<text x="958" y="835.7910447761194" font-size="12.5">• RG-6 com conectores F + adaptador F → SMA</text>
+<text x="958" y="859.7910447761194" font-size="12.5">• toroide FT-240-43 ou ferrites de clipe</text>
+<text x="958" y="883.7910447761194" font-size="12.5" font-weight="bold">Por que essas medidas</text>
+<text x="958" y="907.7910447761194" font-size="12.5">• 1/2 onda: 142,5 / 20,1 = 7,1 m no total</text>
+<text x="958" y="931.7910447761194" font-size="12.5">• 1/4 de onda de altura (~3,7 m): o dipolo tem ~70 ohms,</text>
+<text x="958" y="955.7910447761194" font-size="12.5">   bom casamento com o RG-6 de 75 ohms</text>
+<text x="958" y="979.7910447761194" font-size="12.5">• só recepção: ±10 cm no comprimento não importam</text>
+<text x="958" y="1003.7910447761194" font-size="12.5" font-weight="bold">Depois</text>
+<text x="958" y="1027.7910447761194" font-size="12.5">• um segundo dipolo igual a 6 m do primeiro</text>
+<text x="958" y="1051.7910447761194" font-size="12.5">   forma a antena dupla do Radio JOVE</text>
+</svg>
