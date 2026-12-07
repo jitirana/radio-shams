@@ -9,6 +9,10 @@ def write_index(data_dir, max_images=96):
     pngs = sorted(data_dir.glob("*/*.png"), reverse=True)[:max_images]
     pred = data_dir / "prediction.txt"
     pred_text = pred.read_text() if pred.exists() else "(no prediction yet)"
+    # Io-related windows (marked "*") in bold yellow
+    pred_html = "\n".join(
+        f'<b style="color:#ffd24a">{html.escape(ln)}</b>' if ln.lstrip().startswith("*")
+        else html.escape(ln) for ln in pred_text.splitlines())
     items = "\n".join(
         f'<figure><a href="{html.escape(str(p.relative_to(data_dir)))}">'
         f'<img loading="lazy" src="{html.escape(str(p.relative_to(data_dir)))}"></a>'
@@ -28,8 +32,8 @@ figure {{ margin: 0 0 24px 0; }}
 <h1>radio-shams</h1>
 <h2>Espectrogramas</h2>
 {items or "<p>(nenhum ainda)</p>"}
-<h2>Previsão Júpiter-Io</h2>
-<pre>{html.escape(pred_text)}</pre>
+<h2>Previsão: o que dá para captar daqui</h2>
+<pre>{pred_html}</pre>
 </body></html>
 """
     (data_dir / "index.html").write_text(page, encoding="utf-8")

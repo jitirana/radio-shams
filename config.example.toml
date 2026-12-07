@@ -30,6 +30,7 @@ data_dir = "~/radio-shams-data"
 keep_csv = false          # raw CSV is ~50 MB per block; keep only the PNG by default
 
 [prediction]
-days = 5
+days = 7                  # nights shown on the web page
 step_minutes = 15
+min_altitude_deg = 10     # ignore Jupiter lower than this (houses, trees, antenna pattern)
 io_only = false
