@@ -64,6 +64,45 @@ Um fio curto (1 m) capta quase nada em 20 MHz: o espectro fica só com o ruído 
 
 O desenho é gerado por `python3 tools/dipole.py docs/dipole-20m.svg`.
 
+## Gerador de teste (burst_sim)
+
+O `burst_sim/burst_sim.ino` transforma o Nano + AD9850 do WTS num gerador de sinais de teste, para
+conferir a cadeia toda (SpyVerter → RTL-SDR → Pi → espectrograma → página) sem depender do céu.
+O programa se repete a cada 4 minutos:
+
+| Tempo | Sinal | Como aparece |
+|---|---|---|
+| 0-60 s | marcador fixo em 21,000 MHz | linha horizontal em 21 MHz |
+| 60-120 s | "Sol": varredura de 25 para 17 MHz | linha inclinada descendo |
+| 120-180 s | "Júpiter": pulsos de 0,5-2 s num arco 24 → 19 → 24 MHz | pontos formando um arco |
+| 180-240 s | silêncio | só ruído |
+
+Pelo monitor serial (9600 baud), uma letra + Enter: `c` ciclo, `m` marcador, `s` Sol, `j` Júpiter, `o` desliga.
+
+Prévia (simulada) do espectrograma:
+
+![Prévia do burst_sim](docs/burst_sim_preview.png)
+
+**Não é um transmissor.** 17-25 MHz não é faixa de radioamador da classe C: nunca ligue antena no AD9850.
+Duas formas de levar o sinal ao SpyVerter:
+
+1. **Carga de 50 ohms (mais simples):** a saída Sine Out 2 do AD9850, com o capacitor de 100 nF do WTS,
+   vai a uma carga fantasma de 50 ohms. O fio curto do SpyVerter fica a alguns centímetros dela e capta
+   só o vazamento. Aproxime ou afaste o fio para ajustar o nível.
+2. **Atenuador resistivo (nível conhecido, ~-70 dBm):**
+
+```
+Sine Out 2 --100 nF--2,2 k--+--2,2 k--+------ vivo do coaxial --> SpyVerter (entrada HF)
+                            |         |
+                           47 ohm    47 ohm
+                            |         |
+GND do AD9850 --------------+---------+------ malha do coaxial
+```
+
+   Fios curtos, resistores de 1/4 W comuns. Se o sinal ficar fraco, troque o segundo 2,2 k por 470 ohms.
+
+Para voltar ao beacon WSPR, grave de novo o `WTS/WTS.ino`.
+
 ## Instalação no Pi
 
 ```bash
