@@ -27,6 +27,7 @@ def test_rtl_power_command_adds_upconverter_offset():
     assert cmd[0] == "rtl_power"
     assert cmd[cmd.index("-f") + 1] == "137000000:145000000:2000"
     assert cmd[cmd.index("-e") + 1] == "30m"
+    assert cmd[cmd.index("-g") + 1] == "49.6"            # max gain behind the SpyVerter
     assert cmd[-1] == "x.csv"
 
 

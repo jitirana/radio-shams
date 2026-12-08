@@ -16,7 +16,9 @@ freq_start_hz = 17000000  # 17-25 MHz covers Jupiter (and the Sun) around 20.1 M
 freq_stop_hz = 25000000
 bin_hz = 2000             # rtl_power bin size
 integration_s = 1         # rtl_power integrates in whole seconds
-gain_db = 30              # 0 = automatic gain; lower it if strong stations saturate
+gain_db = 49.6            # R820T maximum: needed behind the SpyVerter (30 buried the
+                          # burst_sim test signal). With a big antenna, lower to ~40 if
+                          # ghost lines appear or the floor jumps (saturation). 0 = auto.
 ppm = 0                   # RTL-SDR v3 has a TCXO; 0 is usually fine
 crop = 0.3                # discard 30% of each hop (the edges of the RTL filter)
 

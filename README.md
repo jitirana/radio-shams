@@ -164,7 +164,7 @@ journalctl -u radio-shams -f
 | Chave | Padrão | O que faz |
 |---|---|---|
 | `observing.mode` | `jupiter` | `jupiter` (Júpiter acima e Sol abaixo do horizonte), `sun` (de dia) ou `always` |
-| `receiver.gain_db` | 30 | abaixe se as emissoras de 21,45-21,85 MHz saturarem |
+| `receiver.gain_db` | 49,6 | máximo do RTL-SDR, necessário atrás do SpyVerter (com 30 o sinal de teste sumia); com antena grande, se aparecerem linhas "fantasmas" ou o fundo subir de repente, baixe para ~40 |
 | `receiver.upconverter_hz` | 120000000 | offset do upconverter (SpyVerter 120 MHz, Ham It Up 125 MHz) |
 | `prediction.min_altitude_deg` | 10 | Júpiter mais baixo que isso não entra na previsão |
 | `prediction.days` | 7 | noites mostradas na página |
