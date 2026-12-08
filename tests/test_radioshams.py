@@ -127,3 +127,27 @@ def test_forecast_after_midnight_shows_the_current_night():
 def test_low_jupiter_is_left_out():
     text = predict.forecast(CFG, datetime(2026, 12, 13, 12, 0, tzinfo=timezone.utc), days=1)
     assert "22:15-22:30  Io-C" not in text          # Jupiter only 1 degree up
+
+
+def test_burst_sim_sketch(tmp_path):
+    """Compile burst_sim.ino on the PC with stub Arduino headers and run its checks."""
+    import shutil
+    import subprocess
+    from pathlib import Path
+
+    if not shutil.which("g++"):
+        pytest.skip("g++ not installed")
+    here = Path(__file__).parent / "burst_sim"
+    exe = tmp_path / "burst_sim_test"
+    subprocess.run(["g++", "-std=c++11", "-Wall", "-Wextra", "-Wno-unused-parameter",
+                    f"-I{here}", "-o", str(exe), str(here / "host_test.cpp")], check=True)
+    out = subprocess.run([str(exe)], capture_output=True, text=True, check=True).stdout
+    assert "all tests passed" in out
+
+
+def test_max_pool_keeps_a_one_bin_carrier():
+    rel = np.zeros((3, 4000), dtype=np.float32)
+    rel[:, 1234] = 20
+    freqs = np.arange(4000) * 2000.0
+    pooled, pf = spectrogram.max_pool(rel, freqs)
+    assert pooled.shape[1] <= 600 and pooled.max() == 20 and len(pf) == pooled.shape[1]
