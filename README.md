@@ -62,7 +62,18 @@ Dois braços de 3,55 m (corte em 3,70 m), fio no sentido leste-oeste a ~3,7 m do
 e coaxial RG-6 de 75 ohms até o SpyVerter. Longe da casa, de fios de energia e do Pi.
 Um fio curto (1 m) capta quase nada em 20 MHz: o espectro fica só com o ruído do receptor.
 
-O desenho é gerado por `python3 tools/dipole.py docs/dipole-20m.svg`.
+### Como prender o fio nos isoladores
+
+![Fixação do fio nos isoladores](docs/dipole-ends.png)
+
+Use cabo flexível de cobre de 1,5-2,5 mm² com capa preta, e nunca dê nó no fio: com o vento, ele quebra
+na dobra. O fio passa pelo furo do isolador, volta, e o rabicho de 10-15 cm é enrolado nele mesmo
+(5-8 voltas), travado com fita ou abraçadeira. A medida do braço vai do furo do isolador central até o furo
+do isolador da ponta. Para encurtar no ajuste, puxe mais fio pelo furo em vez de cortar. No centro, a volta
+segura a força e a solda fica folgada. A corda vai presa ao isolador com um nó lais de guia.
+
+Os desenhos são gerados por `python3 tools/dipole.py docs/dipole-20m.svg` e
+`python3 tools/dipole_ends.py docs/dipole-ends.svg`.
 
 ## Gerador de teste (burst_sim)
 
