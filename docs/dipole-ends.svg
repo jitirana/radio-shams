@@ -1,0 +1,205 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1180" width="1400" height="1180" font-family="Arial, Helvetica, sans-serif" font-size="14">
+<title>Fixação do fio nos isoladores</title>
+<rect width="1400" height="1180" fill="#ffffff"/>
+<text x="700.0" y="40" text-anchor="middle" font-size="21" font-weight="bold">Como prender o fio do dipolo nos isoladores (sem nó no fio)</text>
+<text x="700.0" y="64" text-anchor="middle" font-size="13" fill="#55606e">Vale para o dipolo de 20,1 MHz do radio-shams e para o de 40 m do WTS.  O fio dá a volta no isolador e o rabicho é enrolado nele mesmo; a corda é que leva a força.</text>
+<rect x="30" y="80" width="1340" height="300" rx="8" fill="#fafbfc" stroke="#c9ced6" stroke-width="1.5"/>
+<text x="700.0" y="106" font-size="15" text-anchor="middle" fill="#1d2430" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke">Visão geral</text>
+<path d="M60 160 L150 200" stroke="#b5651d" stroke-width="4" stroke-dasharray="10 4"/>
+<path d="M1340 160 L1250 200" stroke="#b5651d" stroke-width="4" stroke-dasharray="10 4"/>
+<text x="70" y="150" font-size="12" text-anchor="start" fill="#b5651d" stroke="#ffffff" stroke-width="4" paint-order="stroke">corda até o suporte</text>
+<text x="1330" y="150" font-size="12" text-anchor="end" fill="#b5651d" stroke="#ffffff" stroke-width="4" paint-order="stroke">corda até o suporte</text>
+<rect x="145.0" y="183.0" width="90" height="34" rx="17.0" fill="#f3efe6" stroke="#8a7f6a" stroke-width="2"/>
+<circle cx="160" cy="200" r="7" fill="#ffffff" stroke="#8a7f6a" stroke-width="2"/>
+<circle cx="220" cy="200" r="7" fill="#ffffff" stroke="#8a7f6a" stroke-width="2"/>
+<rect x="1165.0" y="183.0" width="90" height="34" rx="17.0" fill="#f3efe6" stroke="#8a7f6a" stroke-width="2"/>
+<circle cx="1180" cy="200" r="7" fill="#ffffff" stroke="#8a7f6a" stroke-width="2"/>
+<circle cx="1240" cy="200" r="7" fill="#ffffff" stroke="#8a7f6a" stroke-width="2"/>
+<rect x="645.0" y="180.0" width="110" height="40" rx="20.0" fill="#f3efe6" stroke="#8a7f6a" stroke-width="2"/>
+<circle cx="660" cy="200" r="7" fill="#ffffff" stroke="#8a7f6a" stroke-width="2"/>
+<circle cx="740" cy="200" r="7" fill="#ffffff" stroke="#8a7f6a" stroke-width="2"/>
+<path d="M220 200 H655 M745 200 H1180" stroke="#1d2430" stroke-width="4"/>
+<path d="M232.0 191 L237.8 209" stroke="#1d2430" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M241.66666666666666 191 L247.46666666666667 209" stroke="#1d2430" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M251.33333333333334 191 L257.1333333333333 209" stroke="#1d2430" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M261.0 191 L266.8 209" stroke="#1d2430" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M270.6666666666667 191 L276.4666666666667 209" stroke="#1d2430" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M280.3333333333333 191 L286.1333333333333 209" stroke="#1d2430" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M1110.0 191 L1115.8 209" stroke="#1d2430" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M1119.6666666666667 191 L1125.4666666666667 209" stroke="#1d2430" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M1129.3333333333333 191 L1135.1333333333332 209" stroke="#1d2430" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M1139.0 191 L1144.8 209" stroke="#1d2430" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M1148.6666666666667 191 L1154.4666666666667 209" stroke="#1d2430" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M1158.3333333333333 191 L1164.1333333333332 209" stroke="#1d2430" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M600.0 191 L606.0 209" stroke="#1d2430" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M610.0 191 L616.0 209" stroke="#1d2430" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M620.0 191 L626.0 209" stroke="#1d2430" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M630.0 191 L636.0 209" stroke="#1d2430" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M640.0 191 L646.0 209" stroke="#1d2430" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M750.0 191 L756.0 209" stroke="#1d2430" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M760.0 191 L766.0 209" stroke="#1d2430" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M770.0 191 L776.0 209" stroke="#1d2430" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M780.0 191 L786.0 209" stroke="#1d2430" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M790.0 191 L796.0 209" stroke="#1d2430" stroke-width="3.5" stroke-linecap="round"/>
+<text x="190" y="240" font-size="12" text-anchor="middle" fill="#1d2430" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke">isolador da ponta</text>
+<text x="1210" y="240" font-size="12" text-anchor="middle" fill="#1d2430" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke">isolador da ponta</text>
+<text x="700" y="170" font-size="12" text-anchor="middle" fill="#1d2430" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke">isolador central</text>
+<path d="M700 220 V340" stroke="#111" stroke-width="7"/>
+<rect x="688" y="240" width="24" height="16" rx="4" fill="#555"/>
+<rect x="688" y="262" width="24" height="16" rx="4" fill="#555"/>
+<rect x="688" y="284" width="24" height="16" rx="4" fill="#555"/>
+<text x="714" y="318" font-size="12" text-anchor="start" fill="#1d2430" stroke="#ffffff" stroke-width="4" paint-order="stroke">coaxial preso ao isolador</text>
+<text x="714" y="334" font-size="12" text-anchor="start" fill="#1d2430" stroke="#ffffff" stroke-width="4" paint-order="stroke">+ choke logo abaixo</text>
+<path d="M220 260 H660 M220 252 V268 M660 252 V268" stroke="#1f5fa8" stroke-width="1.5"/>
+<path d="M740 260 H1180 M740 252 V268 M1180 252 V268" stroke="#1f5fa8" stroke-width="1.5"/>
+<text x="440" y="254" font-size="13" text-anchor="middle" fill="#1f5fa8" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke">comprimento do braço</text>
+<text x="440" y="286" font-size="12" text-anchor="middle" fill="#1f5fa8" stroke="#ffffff" stroke-width="4" paint-order="stroke">medido do furo do isolador central até o furo do isolador da ponta</text>
+<text x="960" y="254" font-size="13" text-anchor="middle" fill="#1f5fa8" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke">comprimento do braço</text>
+<text x="960" y="286" font-size="12" text-anchor="middle" fill="#1f5fa8" stroke="#ffffff" stroke-width="4" paint-order="stroke">20,1 MHz: corte 3,70 m (ajuste ~3,55)  |  40 m: corte ~10,5 m</text>
+<text x="700.0" y="360" font-size="12" text-anchor="middle" fill="#55606e" stroke="#ffffff" stroke-width="4" paint-order="stroke">Os dois braços iguais.  O rabicho dobrado não conta no comprimento.</text>
+<rect x="30" y="400" width="440" height="440" rx="8" fill="#fafbfc" stroke="#c9ced6" stroke-width="1.5"/>
+<text x="250.0" y="426" font-size="15" text-anchor="middle" fill="#1d2430" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke">1. Ponta do fio no isolador</text>
+<text x="250.0" y="444" font-size="12" text-anchor="middle" fill="#55606e" stroke="#ffffff" stroke-width="4" paint-order="stroke">vista de cima, ampliada</text>
+<rect x="95.0" y="546.0" width="130" height="48" rx="24.0" fill="#f3efe6" stroke="#8a7f6a" stroke-width="2"/>
+<circle cx="118" cy="570" r="7" fill="#ffffff" stroke="#8a7f6a" stroke-width="2"/>
+<circle cx="202" cy="570" r="7" fill="#ffffff" stroke="#8a7f6a" stroke-width="2"/>
+<path d="M118 570 C90 530 70 530 70 570 C70 600 100 600 118 570" stroke="#b5651d" stroke-width="5" fill="none"/>
+<path d="M70 560 L46 500" stroke="#b5651d" stroke-width="5" stroke-dasharray="10 4"/>
+<text x="56" y="630" font-size="12" text-anchor="start" fill="#b5651d" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke">corda com nó</text>
+<text x="56" y="645" font-size="12" text-anchor="start" fill="#b5651d" stroke="#ffffff" stroke-width="4" paint-order="stroke">lais de guia</text>
+<path d="M450 570 H210" stroke="#1d2430" stroke-width="5"/>
+<path d="M210 570 C190 570 190 548 212 548 H262" stroke="#1d2430" stroke-width="5" fill="none"/>
+<path d="M262 548 C277 548 280 564 286 570" stroke="#1d2430" stroke-width="5" fill="none"/>
+<path d="M282.0 561 L289.7142857142857 579" stroke="#1d2430" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M294.85714285714283 561 L302.57142857142856 579" stroke="#1d2430" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M307.7142857142857 561 L315.42857142857144 579" stroke="#1d2430" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M320.57142857142856 561 L328.2857142857143 579" stroke="#1d2430" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M333.42857142857144 561 L341.14285714285717 579" stroke="#1d2430" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M346.2857142857143 561 L354.0 579" stroke="#1d2430" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M359.1428571428571 561 L366.85714285714283 579" stroke="#1d2430" stroke-width="3.5" stroke-linecap="round"/>
+<rect x="373.0" y="560" width="22" height="20" rx="3" fill="#222"/>
+<text x="327" y="536" font-size="12.5" text-anchor="middle" fill="#1d2430" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke">5-8 voltas firmes</text>
+<text x="372" y="604" font-size="12" text-anchor="middle" fill="#1d2430" stroke="#ffffff" stroke-width="4" paint-order="stroke">fita isolante ou</text>
+<text x="372" y="619" font-size="12" text-anchor="middle" fill="#1d2430" stroke="#ffffff" stroke-width="4" paint-order="stroke">abraçadeira preta</text>
+<text x="448" y="560" font-size="12" text-anchor="end" fill="#1d2430" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke">braço</text>
+<path d="M202 586 V675" stroke="#d62728" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="82" y="670" font-size="12" text-anchor="start" fill="#d62728" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke">a medida termina aqui (no furo)</text>
+<path d="M212 510 H384" stroke="#55606e" stroke-width="1.2"/>
+<path d="M212 504 V516 M384 504 V516" stroke="#55606e" stroke-width="1.2"/>
+<text x="298" y="502" font-size="12" text-anchor="middle" fill="#55606e" stroke="#ffffff" stroke-width="4" paint-order="stroke">rabicho de 10-15 cm</text>
+<text x="50" y="710" font-size="12.5" text-anchor="start" fill="#1d2430" stroke="#ffffff" stroke-width="4" paint-order="stroke">1) Marque a medida do braço no fio.</text>
+<text x="50" y="731" font-size="12.5" text-anchor="start" fill="#1d2430" stroke="#ffffff" stroke-width="4" paint-order="stroke">2) Passe pelo furo até a marca e dobre de volta.</text>
+<text x="50" y="752" font-size="12.5" text-anchor="start" fill="#1d2430" stroke="#ffffff" stroke-width="4" paint-order="stroke">3) Enrole o rabicho no próprio fio (5-8 voltas).</text>
+<text x="50" y="773" font-size="12.5" text-anchor="start" fill="#1d2430" stroke="#ffffff" stroke-width="4" paint-order="stroke">4) Trave a ponta com fita ou abraçadeira.</text>
+<text x="50" y="794" font-size="12.5" text-anchor="start" fill="#1d2430" stroke="#ffffff" stroke-width="4" paint-order="stroke">Não precisa descascar: na ponta não passa corrente.</text>
+<text x="50" y="815" font-size="12.5" text-anchor="start" fill="#d62728" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke">Nunca dê nó no fio: ele quebra na dobra com o vento.</text>
+<rect x="485" y="400" width="440" height="440" rx="8" fill="#fafbfc" stroke="#c9ced6" stroke-width="1.5"/>
+<text x="705.0" y="426" font-size="15" text-anchor="middle" fill="#1d2430" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke">2. Centro: força na volta, não na solda</text>
+<text x="705.0" y="444" font-size="12" text-anchor="middle" fill="#55606e" stroke="#ffffff" stroke-width="4" paint-order="stroke">isolador central visto de frente</text>
+<rect x="595" y="510" width="220" height="80" rx="10" fill="#f3efe6" stroke="#8a7f6a" stroke-width="2"/>
+<circle cx="620" cy="535" r="7" fill="#ffffff" stroke="#8a7f6a" stroke-width="2"/>
+<circle cx="790" cy="535" r="7" fill="#ffffff" stroke="#8a7f6a" stroke-width="2"/>
+<circle cx="691" cy="574" r="4" fill="#ffffff" stroke="#8a7f6a" stroke-width="1.5"/>
+<circle cx="719" cy="574" r="4" fill="#ffffff" stroke="#8a7f6a" stroke-width="1.5"/>
+<path d="M500 535 H620" stroke="#1d2430" stroke-width="5"/>
+<path d="M620 535 C634 535 634 552 620 552 H590" stroke="#1d2430" stroke-width="4" fill="none"/>
+<path d="M530.0 533 L537.2 551" stroke="#1d2430" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M542.0 533 L549.2 551" stroke="#1d2430" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M554.0 533 L561.2 551" stroke="#1d2430" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M566.0 533 L573.2 551" stroke="#1d2430" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M578.0 533 L585.2 551" stroke="#1d2430" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M622 552 C640 580 675 600 697 620" stroke="#c8792a" stroke-width="3" fill="none"/>
+<path d="M910 535 H790" stroke="#1d2430" stroke-width="5"/>
+<path d="M790 535 C776 535 776 552 790 552 H820" stroke="#1d2430" stroke-width="4" fill="none"/>
+<path d="M820.0 533 L827.2 551" stroke="#1d2430" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M832.0 533 L839.2 551" stroke="#1d2430" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M844.0 533 L851.2 551" stroke="#1d2430" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M856.0 533 L863.2 551" stroke="#1d2430" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M868.0 533 L875.2 551" stroke="#1d2430" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M788 552 C770 580 735 600 713 620" stroke="#c8792a" stroke-width="3" fill="none"/>
+<text x="500" y="524" font-size="12" text-anchor="start" fill="#1d2430" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke">braço</text>
+<text x="910" y="524" font-size="12" text-anchor="end" fill="#1d2430" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke">braço</text>
+<rect x="693" y="620" width="24" height="16" fill="#9aa0a6"/>
+<path d="M705 636 V780" stroke="#111" stroke-width="10"/>
+<path d="M691 660 H719" stroke="#111" stroke-width="4"/>
+<text x="727" y="664" font-size="12" text-anchor="start" fill="#1d2430" stroke="#ffffff" stroke-width="4" paint-order="stroke">abraçadeira prende o coaxial</text>
+<text x="727" y="679" font-size="12" text-anchor="start" fill="#1d2430" stroke="#ffffff" stroke-width="4" paint-order="stroke">nos 2 furinhos do isolador</text>
+<text x="675" y="616" font-size="11.5" text-anchor="end" fill="#c8792a" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke">vivo</text>
+<text x="735" y="616" font-size="11.5" text-anchor="start" fill="#55606e" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke">malha</text>
+<text x="727" y="710" font-size="12" text-anchor="start" fill="#1d2430" stroke="#ffffff" stroke-width="4" paint-order="stroke">soldas cobertas com</text>
+<text x="727" y="725" font-size="12" text-anchor="start" fill="#1d2430" stroke="#ffffff" stroke-width="4" paint-order="stroke">fita autofusão + fita isolante</text>
+<rect x="690" y="740" width="30" height="11" rx="3" fill="#555"/>
+<rect x="690" y="754" width="30" height="11" rx="3" fill="#555"/>
+<rect x="690" y="768" width="30" height="11" rx="3" fill="#555"/>
+<text x="681" y="760" font-size="12" text-anchor="end" fill="#1d2430" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke">choke</text>
+<text x="505" y="788" font-size="12.5" text-anchor="start" fill="#1d2430" stroke="#ffffff" stroke-width="4" paint-order="stroke">Cada braço dá a volta no furo e é enrolado como na ponta;</text>
+<text x="505" y="806" font-size="12.5" text-anchor="start" fill="#1d2430" stroke="#ffffff" stroke-width="4" paint-order="stroke">só a sobra descascada vai à solda, com folga (sem esticar).</text>
+<text x="505" y="824" font-size="12.5" text-anchor="start" fill="#1d2430" stroke="#ffffff" stroke-width="4" paint-order="stroke">Assim o vento e o peso do coaxial não puxam a solda.</text>
+<rect x="940" y="400" width="430" height="440" rx="8" fill="#fafbfc" stroke="#c9ced6" stroke-width="1.5"/>
+<text x="1155.0" y="426" font-size="15" text-anchor="middle" fill="#1d2430" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke">3. Ajuste pelo rabicho e isoladores</text>
+<text x="1155.0" y="444" font-size="12" text-anchor="middle" fill="#55606e" stroke="#ffffff" stroke-width="4" paint-order="stroke">sem cortar o fio</text>
+<rect x="965.0" y="495.0" width="90" height="30" rx="15.0" fill="#f3efe6" stroke="#8a7f6a" stroke-width="2"/>
+<circle cx="982" cy="510" r="7" fill="#ffffff" stroke="#8a7f6a" stroke-width="2"/>
+<circle cx="1038" cy="510" r="7" fill="#ffffff" stroke="#8a7f6a" stroke-width="2"/>
+<path d="M1350 510 H1038" stroke="#1d2430" stroke-width="4"/>
+<path d="M1038 510 C1024 510 1024 494 1040 494 H1070" stroke="#1d2430" stroke-width="4" fill="none"/>
+<path d="M1072.0 501 L1080.16 519" stroke="#1d2430" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M1085.6 501 L1093.76 519" stroke="#1d2430" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M1099.2 501 L1107.3600000000001 519" stroke="#1d2430" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M1112.8 501 L1120.96 519" stroke="#1d2430" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M1126.4 501 L1134.5600000000002 519" stroke="#1d2430" stroke-width="3.5" stroke-linecap="round"/>
+<rect x="1143.0" y="500" width="18" height="20" rx="3" fill="#222"/>
+<text x="970" y="484" font-size="12" text-anchor="start" fill="#1d2430" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke">antes</text>
+<rect x="965.0" y="590.0" width="90" height="30" rx="15.0" fill="#f3efe6" stroke="#8a7f6a" stroke-width="2"/>
+<circle cx="982" cy="605" r="7" fill="#ffffff" stroke="#8a7f6a" stroke-width="2"/>
+<circle cx="1038" cy="605" r="7" fill="#ffffff" stroke="#8a7f6a" stroke-width="2"/>
+<path d="M1350 605 H1038" stroke="#1d2430" stroke-width="4"/>
+<path d="M1038 605 C1024 605 1024 589 1040 589 H1110" stroke="#1d2430" stroke-width="4" fill="none"/>
+<path d="M1112.0 596 L1120.16 614" stroke="#1d2430" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M1125.6 596 L1133.76 614" stroke="#1d2430" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M1139.2 596 L1147.3600000000001 614" stroke="#1d2430" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M1152.8 596 L1160.96 614" stroke="#1d2430" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M1166.4 596 L1174.5600000000002 614" stroke="#1d2430" stroke-width="3.5" stroke-linecap="round"/>
+<rect x="1183.0" y="595" width="18" height="20" rx="3" fill="#222"/>
+<text x="970" y="579" font-size="12" text-anchor="start" fill="#1d2430" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke">ROE mínima abaixo da frequência:</text>
+<text x="970" y="639" font-size="12" text-anchor="start" fill="#1d2430" stroke="#ffffff" stroke-width="4" paint-order="stroke">braço comprido: desenrole, puxe mais fio pelo furo</text>
+<text x="970" y="655" font-size="12" text-anchor="start" fill="#1d2430" stroke="#ffffff" stroke-width="4" paint-order="stroke">(o rabicho fica maior) e enrole de novo.</text>
+<text x="970" y="671" font-size="12" text-anchor="start" fill="#1d2430" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke">Só corte a sobra quando a ROE estiver certa.</text>
+<text x="960" y="700" font-size="13" text-anchor="start" fill="#1d2430" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke">Isoladores baratos:</text>
+<text x="960" y="722" font-size="12.5" text-anchor="start" fill="#1d2430" stroke="#ffffff" stroke-width="4" paint-order="stroke">porcelana tipo ovo ou plástico para antena (R$ 5-10);</text>
+<text x="960" y="742" font-size="12.5" text-anchor="start" fill="#1d2430" stroke="#ffffff" stroke-width="4" paint-order="stroke">caseiro: tábua de corte de polipropileno ou um</text>
+<text x="960" y="762" font-size="12.5" text-anchor="start" fill="#1d2430" stroke="#ffffff" stroke-width="4" paint-order="stroke">pedaço de cano de PVC de ~8 cm com um furo em cada</text>
+<text x="960" y="782" font-size="12.5" text-anchor="start" fill="#1d2430" stroke="#ffffff" stroke-width="4" paint-order="stroke">ponta (lixe as bordas do furo para não cortar o fio).</text>
+<text x="960" y="802" font-size="12.5" text-anchor="start" fill="#1d2430" stroke="#ffffff" stroke-width="4" paint-order="stroke">Fio: cabo flexível de cobre 1,5-2,5 mm², capa preta.</text>
+<rect x="30" y="860" width="1340" height="300" rx="8" fill="#fbf7ef" stroke="#d8c7a3" stroke-width="1.5"/>
+<text x="700.0" y="888" font-size="15" text-anchor="middle" fill="#1d2430" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke">Nó lais de guia (bowline) na corda: não corre, não aperta e desata fácil</text>
+<path d="M110 1120 V930" stroke="#b5651d" stroke-width="7" stroke-linecap="round"/>
+<text x="102" y="920" font-size="11" text-anchor="end" fill="#55606e" stroke="#ffffff" stroke-width="4" paint-order="stroke">parte fixa</text>
+<ellipse cx="124" cy="1000" rx="16" ry="20" fill="none" stroke="#b5651d" stroke-width="7"/>
+<text x="200" y="960" font-size="12.5" text-anchor="start" fill="#1d2430" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke">1. Faça uma volta pequena</text>
+<text x="200" y="978" font-size="12" text-anchor="start" fill="#1d2430" stroke="#ffffff" stroke-width="4" paint-order="stroke">(o "buraco") na parte fixa da corda.</text>
+<path d="M430 1120 V930" stroke="#b5651d" stroke-width="7" stroke-linecap="round"/>
+<text x="422" y="920" font-size="11" text-anchor="end" fill="#55606e" stroke="#ffffff" stroke-width="4" paint-order="stroke">parte fixa</text>
+<ellipse cx="444" cy="1000" rx="16" ry="20" fill="none" stroke="#b5651d" stroke-width="7"/>
+<path d="M500 1110 C500 1060 450 1040 444 1005" stroke="#d9a35b" stroke-width="7" fill="none" stroke-linecap="round"/>
+<text x="520" y="960" font-size="12.5" text-anchor="start" fill="#1d2430" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke">2. Passe a ponta por dentro</text>
+<text x="520" y="978" font-size="12" text-anchor="start" fill="#1d2430" stroke="#ffffff" stroke-width="4" paint-order="stroke">da volta, de baixo para cima.</text>
+<path d="M750 1120 V930" stroke="#b5651d" stroke-width="7" stroke-linecap="round"/>
+<text x="742" y="920" font-size="11" text-anchor="end" fill="#55606e" stroke="#ffffff" stroke-width="4" paint-order="stroke">parte fixa</text>
+<ellipse cx="764" cy="1000" rx="16" ry="20" fill="none" stroke="#b5651d" stroke-width="7"/>
+<path d="M820 1110 C820 1060 770 1040 764 1005" stroke="#d9a35b" stroke-width="7" fill="none" stroke-linecap="round"/>
+<path d="M764 1005 C760 960 730 945 720 970 C710 990 740 970 754 986" stroke="#d9a35b" stroke-width="7" fill="none" stroke-linecap="round"/>
+<text x="840" y="960" font-size="12.5" text-anchor="start" fill="#1d2430" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke">3. Contorne a parte fixa</text>
+<text x="840" y="978" font-size="12" text-anchor="start" fill="#1d2430" stroke="#ffffff" stroke-width="4" paint-order="stroke">por trás.</text>
+<path d="M1070 1120 V930" stroke="#b5651d" stroke-width="7" stroke-linecap="round"/>
+<text x="1062" y="920" font-size="11" text-anchor="end" fill="#55606e" stroke="#ffffff" stroke-width="4" paint-order="stroke">parte fixa</text>
+<ellipse cx="1084" cy="1000" rx="16" ry="20" fill="none" stroke="#b5651d" stroke-width="7"/>
+<path d="M1140 1110 C1140 1060 1090 1040 1084 1005" stroke="#d9a35b" stroke-width="7" fill="none" stroke-linecap="round"/>
+<path d="M1084 1005 C1080 960 1050 945 1040 970 C1030 990 1060 970 1074 986" stroke="#d9a35b" stroke-width="7" fill="none" stroke-linecap="round"/>
+<path d="M1074 986 C1080 1020 1100 1050 1110 1110" stroke="#d9a35b" stroke-width="7" fill="none" stroke-linecap="round"/>
+<path d="M1140 1110 C1145 1140 1105 1140 1110 1110" stroke="#d9a35b" stroke-width="7" fill="none"/>
+<text x="1125" y="1155" font-size="11" text-anchor="middle" fill="#b5651d" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke">alça (no furo do isolador)</text>
+<text x="1160" y="960" font-size="12.5" text-anchor="start" fill="#1d2430" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke">4. Volte pelo mesmo buraco</text>
+<text x="1160" y="978" font-size="12" text-anchor="start" fill="#1d2430" stroke="#ffffff" stroke-width="4" paint-order="stroke">e puxe: a alça fica no isolador.</text>
+<text x="700.0" y="1150" font-size="12" text-anchor="middle" fill="#55606e" stroke="#ffffff" stroke-width="4" paint-order="stroke">Parte fixa = a corda que vai até o suporte.  Ponta = a sobra que passa pelo furo do isolador e forma a alça.</text>
+</svg>
