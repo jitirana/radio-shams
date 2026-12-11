@@ -9,6 +9,8 @@ elevation_m = 260
 timezone = "America/Fortaleza"
 
 [receiver]
+device = ""               # RTL-SDR serial number (rtl_test lists it), e.g. "00000020".
+                          # Empty = first dongle found. Set it when two dongles share the Pi.
 # Upconverter LO: SpyVerter 120 MHz (Nooelec Ham It Up: 125 MHz).
 # The RTL-SDR is tuned to the HF frequency + this offset.
 upconverter_hz = 120000000
