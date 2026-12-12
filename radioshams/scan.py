@@ -9,12 +9,16 @@ def rtl_power_cmd(rx, minutes, out_csv):
 
     The RTL-SDR is tuned to the HF band + the upconverter offset
     (17-25 MHz becomes 137-145 MHz with the 120 MHz SpyVerter).
+    rx["device"] (optional) picks the dongle by serial number or index;
+    needed when more than one RTL-SDR is plugged into the Pi.
     """
     off = rx["upconverter_hz"]
     start = rx["freq_start_hz"] + off
     stop = rx["freq_stop_hz"] + off
+    dev = str(rx.get("device", "")).strip()
     return [
         "rtl_power",
+        *(["-d", dev] if dev else []),
         "-f", f"{start}:{stop}:{rx['bin_hz']}",
         "-i", f"{int(rx['integration_s'])}",
         "-g", f"{rx['gain_db']}",

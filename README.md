@@ -177,6 +177,7 @@ journalctl -u radio-shams -f
 | `observing.mode` | `jupiter` | `jupiter` (Júpiter acima e Sol abaixo do horizonte), `sun` (de dia) ou `always` |
 | `receiver.gain_db` | 49,6 | máximo do RTL-SDR, necessário atrás do SpyVerter (com 30 o sinal de teste sumia); com antena grande, se aparecerem linhas "fantasmas" ou o fundo subir de repente, baixe para ~40 |
 | `receiver.upconverter_hz` | 120000000 | offset do upconverter (SpyVerter 120 MHz, Ham It Up 125 MHz) |
+| `receiver.device` | `""` | número de série do RTL-SDR (o `rtl_test` mostra). Vazio = o primeiro encontrado. Obrigatório com dois dongles no Pi (aqui: `"00000020"`; grave com `rtl_eeprom -d 0 -s 00000020`) |
 | `prediction.min_altitude_deg` | 10 | Júpiter mais baixo que isso não entra na previsão |
 | `prediction.days` | 7 | noites mostradas na página |
 | `observing.keep_csv` | false | o CSV tem ~50 MB por bloco; por padrão fica só o PNG |

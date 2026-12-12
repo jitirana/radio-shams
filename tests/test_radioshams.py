@@ -31,6 +31,13 @@ def test_rtl_power_command_adds_upconverter_offset():
     assert cmd[-1] == "x.csv"
 
 
+def test_rtl_power_command_picks_device_by_serial():
+    assert "-d" not in scan.rtl_power_cmd(dict(RX, device=""), 30, "x.csv")
+    assert "-d" not in scan.rtl_power_cmd({k: v for k, v in RX.items() if k != "device"}, 30, "x.csv")
+    cmd = scan.rtl_power_cmd(dict(RX, device="00000020"), 30, "x.csv")
+    assert cmd[1:3] == ["-d", "00000020"]
+
+
 def test_csv_read_joins_hops_and_removes_offset(tmp_path):
     p = tmp_path / "b.csv"
     write_csv(p)
